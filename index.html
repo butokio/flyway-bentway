@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flyway: birding at The Bentway</title>
+  <meta name="description" content="Flyway is the birding half of Look Up, a service design concept for The Bentway in Toronto. Share a find, see the gallery, and join a bird walk.">
+  <meta name="theme-color" content="#F6F4EC">
+  <meta name="color-scheme" content="light">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/nanum-brush-script-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="shell">
+    <header class="site-header">
+      <button class="icon-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"></button>
+      <a class="wordmark" href="#/" aria-label="The Bentway, birding home">The Bentway</a>
+      <span aria-hidden="true"></span>
+    </header>
+
+    <div class="menu" id="menu" hidden></div>
+
+    <main id="main" tabindex="-1">
+      <noscript><p class="page">Flyway needs JavaScript to show its pages. Please turn it on and reload.</p></noscript>
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+      <p>Flyway is a student prototype for Look Up, a service design concept for The Bentway in Toronto. It is for user testing.</p>
+      <p>Sample photos come from Wikimedia Commons and are credited beside each one in the <a href="#/gallery">gallery</a>.</p>
+    </footer>
+  </div>
+
+  <script src="data/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
